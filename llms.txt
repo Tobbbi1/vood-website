@@ -1,0 +1,35 @@
+# Vood
+
+> Vood ist eine kostenlose App für iPhone und Android, mit der Gäste Restaurants und Imbisse in ihrer Nähe finden und direkt beim Laden bestellen – Lieferung oder Abholung. Ohne Konto, ohne Tracking und ohne Werbung; der Kaufvertrag kommt direkt mit dem jeweiligen Restaurant zustande, bezahlt wird im Online-Shop des Ladens.
+
+## Das Wichtigste
+
+- Gratis für Gäste; bezahlt wird nur das Essen, direkt im Online-Shop des Restaurants.
+- Zeigt Läden in der Umgebung mit Öffnungszeiten, Entfernung und Lieferinfos; Filter nach Küche und Suche nach dem Lieblingsladen.
+- Warenkorb mit Größen, Extras und Anmerkungen; er wird automatisch an den Shop des Restaurants übergeben.
+- Tagesangebote (z. B. Pizzatag, Dönertag), Favoriten, Bestellübersicht mit Rechnungszugriff, Allergene und Zusatzstoffe in der Speisekarte.
+- Impressum, AGB und Datenschutz jedes Ladens einsehbar.
+- Datenschutz: Der Standort verlässt das Gerät nicht und dient nur der Entfernungsberechnung; Favoriten, Warenkorb und Bestellübersicht werden nur auf dem Gerät gespeichert.
+- Vood ist kein klassischer Lieferdienst-Vermittler.
+- Für Restaurants und Imbisse: Läden mit vidofood (https://vidofood.de) sind automatisch in der Vood App, ohne Aufpreis.
+
+## Apps
+
+- [App Store (iPhone)](https://apps.apple.com/de/app/vood-essen-bestellen/id6804287501)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=de.vidofood.app)
+
+## Seiten
+
+- [Startseite](https://vidofood.app/)
+- [vidofood für Läden (Preise und Anmeldung)](https://vidofood.de)
+- [Impressum](https://vidofood.app/impressum.html) · [Datenschutz](https://vidofood.app/datenschutz.html)
+
+## Kontakt
+
+- E-Mail (auch für Läden, die Partner werden möchten): info@vidofood.de
+
+## Anbieter
+
+- Vidomedia UG (haftungsbeschränkt), Koppeldamm 29, 30855 Langenhagen, Deutschland
+- Vidomedia: https://vidomedia.de/
+- Vidomedia auf Google (Unternehmensprofil): https://www.google.com/maps?cid=2764071632989290631
